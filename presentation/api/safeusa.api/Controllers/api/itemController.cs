@@ -1,4 +1,5 @@
 ﻿using MediatR;
+using System.Security.Claims;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 using safeusa.application.DTO;
@@ -21,11 +22,15 @@ namespace safeusa.api.Controllers.api
         [HttpPost("addItem")]
         public async Task<IActionResult> addItem([FromBody]setItemDTO myitemDTO)
         {
+            if (!int.TryParse(User.FindFirstValue(ClaimTypes.NameIdentifier), out var userId))
+                return Unauthorized();
+
             try
             {
                 var command = new createItemCommand
                 {
-                    itemDTO = myitemDTO
+                    itemDTO = myitemDTO,
+                    UserId = userId
                 };
                 var result=await _mediator.Send(command);
                 return Ok(result);

@@ -1,24 +1,72 @@
-﻿using AutoMapper;
+using AutoMapper;
 using safeusa.application.DTO;
 using safeusa.domain;
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 
 namespace safeusa.application.helper
 {
-    public class autoMapper:Profile
+    public class autoMapper : Profile
     {
         public autoMapper()
         {
-            CreateMap<setItemDTO, Item>();
-            CreateMap<Item, getItemDTO>();
-            CreateMap<setRecallDTO, Recall>();
+            // Vin value object <-> string
+            CreateMap<string, Vin>().ConvertUsing(s => Vin.FromOptional(s)!);
+            CreateMap<Vin, string>().ConvertUsing(v => v == null ? null! : v.Value);
+
+            // Item
+            CreateMap<setItemDTO, Item>()
+                .ForMember(d => d.Id, o => o.Ignore())
+                .ForMember(d => d.PublicId, o => o.Ignore())
+                .ForMember(d => d.UserId, o => o.MapFrom((s, d, m, ctx) => (int)ctx.Items["UserId"]))
+                .ForMember(d => d.AddedAt, o => o.MapFrom(_ => DateTime.UtcNow))
+                .ForMember(d => d.LastCheckedAt, o => o.Ignore())
+                .ForMember(d => d.RemovedAt, o => o.Ignore())
+                .ForMember(d => d.Matches, o => o.Ignore());
+
+            CreateMap<Item, getItemDTO>()
+                .ForMember(d => d.OpenRecallCount, o => o.MapFrom(s => s.Matches.Count(m => m.IsOpen)));
+
+            // Recall
+            CreateMap<setRecallProductDTO, RecallProduct>()
+                .ForMember(d => d.Id, o => o.Ignore())
+                .ForMember(d => d.RecallId, o => o.Ignore())
+                .ForMember(d => d.Recall, o => o.Ignore());
+            CreateMap<RecallProduct, getRecallProductDTO>();
+
+            CreateMap<setRecallDTO, Recall>()
+                .ForMember(d => d.Id, o => o.Ignore())
+                .ForMember(d => d.PublicId, o => o.Ignore())
+                .ForMember(d => d.Matches, o => o.Ignore());
             CreateMap<Recall, getRecall>();
-            CreateMap<setRecallmatchDTO,RecallMatch>();
-            CreateMap<RecallMatch, getRecallMatch>();
+
+            // RecallMatch
+            CreateMap<setRecallmatchDTO, RecallMatch>()
+                .ForMember(d => d.MatchedAt, o => o.MapFrom(_ => DateTime.UtcNow));
+
+            CreateMap<RecallMatch, getRecallMatch>()
+                .ForMember(d => d.ItemName, o => o.MapFrom(s => s.Item.Name))
+                .ForMember(d => d.ResolvedAt, o => o.MapFrom(s => s.Resolution == null ? (DateTime?)null : s.Resolution.ResolvedAt))
+                .ForMember(d => d.FixedOn, o => o.MapFrom(s => s.Resolution == null ? null : s.Resolution.FixedOn))
+                .ForMember(d => d.ResolutionNote, o => o.MapFrom(s => s.Resolution == null ? null : s.Resolution.Note));
+            // ItemPublicId, RecallPublicId, RecallTitle, RecallHazard, RecallRemedy and
+            // RecallRiskLevel map automatically (AutoMapper flattening).
+
+            // User
+            CreateMap<registerDTO, User>()
+                .ForMember(d => d.UserName, o => o.MapFrom(s => string.IsNullOrWhiteSpace(s.Username) ? s.Email : s.Username))
+                .ForMember(d => d.PhoneNumber, o => o.MapFrom(s => s.phoneNumber))
+                .ForMember(d => d.CurrentStatus, o => o.MapFrom(_ => true))
+                .ForMember(d => d.Id, o => o.Ignore())
+                .ForMember(d => d.userRoles, o => o.Ignore());
+
+            CreateMap<updateUserDTO, User>()
+                .ForAllMembers(o => o.Condition((src, dest, value) => value != null));
+
+            CreateMap<User, getUserDTO>()
+                .ForMember(d => d.Roles, o => o.MapFrom(s => s.userRoles.Select(r => r.Role.Name)));
+
+            // Role
+            CreateMap<setRoleDTO, Role>();
+            CreateMap<Role, getRoleDTO>();
         }
     }
 }

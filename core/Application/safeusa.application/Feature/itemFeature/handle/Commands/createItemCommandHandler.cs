@@ -25,7 +25,7 @@ namespace safeusa.application.Feature.itemFeature.handle.Commands
         public async Task<baseCommandResponse> Handle(createItemCommand request, CancellationToken cancellationToken)
         {
             var response =new baseCommandResponse();
-            var returndto=_mapper.Map<Item>(request.itemDTO);
+            var returndto=_mapper.Map<Item>(request.itemDTO, opt => opt.Items["UserId"] = request.UserId);
             var result=await _repository.addItem(returndto);
             if (result == true)
             {
