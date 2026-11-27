@@ -1,0 +1,33 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Folder Include="DTO\Items\" />
+    <Folder Include="DTO\RecallMatches\" />
+    <Folder Include="DTO\Recalls\" />
+    <Folder Include="Feature\authFeature\handles\Commands\" />
+    <Folder Include="Feature\authFeature\handles\Queries\" />
+    <Folder Include="Feature\authFeature\request\Commands\" />
+    <Folder Include="Feature\authFeature\request\Queries\" />
+    <Folder Include="Feature\authFeature\Validation\" />
+    <Folder Include="Feature\itemFeature\Validation\" />
+    <Folder Include="Feature\recallFeature\Validation\" />
+    <Folder Include="Feature\recallMatchFeature\Validation\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AutoMapper.Extensions.Microsoft.DependencyInjection" Version="12.0.1" />
+    <PackageReference Include="FluentValidation.AspNetCore" Version="11.3.1" />
+    <PackageReference Include="MediatR.Extensions.Microsoft.DependencyInjection" Version="11.1.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\Domain\safeusa.domain\safeusa.domain.csproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,12 @@
+C:\Project\safeusa\core\Domain\safeusa.domain\bin\Debug\net8.0\safeusa.domain.deps.json
+C:\Project\safeusa\core\Domain\safeusa.domain\bin\Debug\net8.0\safeusa.domain.dll
+C:\Project\safeusa\core\Domain\safeusa.domain\bin\Debug\net8.0\safeusa.domain.pdb
+C:\Project\safeusa\core\Domain\safeusa.domain\obj\Debug\net8.0\safeusa.domain.csproj.AssemblyReference.cache
+C:\Project\safeusa\core\Domain\safeusa.domain\obj\Debug\net8.0\safeusa.domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Project\safeusa\core\Domain\safeusa.domain\obj\Debug\net8.0\safeusa.domain.AssemblyInfoInputs.cache
+C:\Project\safeusa\core\Domain\safeusa.domain\obj\Debug\net8.0\safeusa.domain.AssemblyInfo.cs
+C:\Project\safeusa\core\Domain\safeusa.domain\obj\Debug\net8.0\safeusa.domain.csproj.CoreCompileInputs.cache
+C:\Project\safeusa\core\Domain\safeusa.domain\obj\Debug\net8.0\safeusa.domain.dll
+C:\Project\safeusa\core\Domain\safeusa.domain\obj\Debug\net8.0\refint\safeusa.domain.dll
+C:\Project\safeusa\core\Domain\safeusa.domain\obj\Debug\net8.0\safeusa.domain.pdb
+C:\Project\safeusa\core\Domain\safeusa.domain\obj\Debug\net8.0\ref\safeusa.domain.dll

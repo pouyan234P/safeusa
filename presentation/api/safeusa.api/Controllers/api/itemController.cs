@@ -1,0 +1,74 @@
+﻿using MediatR;
+using Microsoft.AspNetCore.Http;
+using Microsoft.AspNetCore.Mvc;
+using safeusa.application.DTO;
+using safeusa.application.Feature.itemFeature.request.Commands;
+using safeusa.application.Feature.itemFeature.request.Queries;
+
+namespace safeusa.api.Controllers.api
+{
+    [Route("api/[controller]")]
+    [ApiController]
+    public class itemController : ControllerBase
+    {
+        private readonly IMediator _mediator;
+
+        public itemController(IMediator mediator)
+        {
+            _mediator = mediator;
+        }
+
+        [HttpPost("addItem")]
+        public async Task<IActionResult> addItem([FromBody]setItemDTO myitemDTO)
+        {
+            try
+            {
+                var command = new createItemCommand
+                {
+                    itemDTO = myitemDTO
+                };
+                var result=await _mediator.Send(command);
+                return Ok(result);
+            }
+            catch (Exception e)
+            {
+                return BadRequest();
+            }
+        }
+
+        [HttpGet("getitem/{id}")]
+        public async Task<IActionResult> getitem(int id)
+        {
+            try
+            {
+                var result = await _mediator.Send(new getItemRequest
+                {
+                    id = id
+                });
+                return Ok(result);
+            }
+            catch (Exception e)
+            {
+                return BadRequest();
+            }
+        }
+
+        [HttpGet("getAllItem/{userid}")]
+        public async Task<IActionResult> getAllItem(int userid)
+        {
+            try
+            {
+                var result = await _mediator.Send(new getAllItemRequest
+                {
+                    id = userid
+                });
+                return Ok(result);
+
+            }
+            catch(Exception e)
+            {
+                return NotFound();
+            }
+        }
+    }
+}

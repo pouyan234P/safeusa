@@ -1,0 +1,15 @@
+C:\Project\safeusa\core\Application\safeusa.application\bin\Debug\net8.0\safeusa.application.deps.json
+C:\Project\safeusa\core\Application\safeusa.application\bin\Debug\net8.0\safeusa.application.dll
+C:\Project\safeusa\core\Application\safeusa.application\bin\Debug\net8.0\safeusa.application.pdb
+C:\Project\safeusa\core\Application\safeusa.application\bin\Debug\net8.0\safeusa.domain.dll
+C:\Project\safeusa\core\Application\safeusa.application\bin\Debug\net8.0\safeusa.domain.pdb
+C:\Project\safeusa\core\Application\safeusa.application\obj\Debug\net8.0\safeusa.application.csproj.AssemblyReference.cache
+C:\Project\safeusa\core\Application\safeusa.application\obj\Debug\net8.0\safeusa.application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Project\safeusa\core\Application\safeusa.application\obj\Debug\net8.0\safeusa.application.AssemblyInfoInputs.cache
+C:\Project\safeusa\core\Application\safeusa.application\obj\Debug\net8.0\safeusa.application.AssemblyInfo.cs
+C:\Project\safeusa\core\Application\safeusa.application\obj\Debug\net8.0\safeusa.application.csproj.CoreCompileInputs.cache
+C:\Project\safeusa\core\Application\safeusa.application\obj\Debug\net8.0\safeusa..3524A2A6.Up2Date
+C:\Project\safeusa\core\Application\safeusa.application\obj\Debug\net8.0\safeusa.application.dll
+C:\Project\safeusa\core\Application\safeusa.application\obj\Debug\net8.0\refint\safeusa.application.dll
+C:\Project\safeusa\core\Application\safeusa.application\obj\Debug\net8.0\safeusa.application.pdb
+C:\Project\safeusa\core\Application\safeusa.application\obj\Debug\net8.0\ref\safeusa.application.dll
