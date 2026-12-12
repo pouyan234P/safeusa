@@ -1,5 +1,5 @@
 ﻿using MediatR;
-using safeusa.application.DTO;
+using safeusa.application.DTO.Recalls;
 using safeusa.application.Responses;
 using System;
 using System.Collections.Generic;

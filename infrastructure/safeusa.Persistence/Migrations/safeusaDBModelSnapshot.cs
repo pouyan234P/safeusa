@@ -198,7 +198,7 @@ namespace safeusa.Persistence.Migrations
 
                     b.HasIndex("BrandNormalized", "ModelNormalized", "Year");
 
-                    b.ToTable("items");
+                    b.ToTable("items", (string)null);
                 });
 
             modelBuilder.Entity("safeusa.domain.Recall", b =>
@@ -298,7 +298,7 @@ namespace safeusa.Persistence.Migrations
                     b.HasIndex("Source", "ExternalId")
                         .IsUnique();
 
-                    b.ToTable("recalls");
+                    b.ToTable("recalls", (string)null);
                 });
 
             modelBuilder.Entity("safeusa.domain.RecallMatch", b =>
@@ -360,7 +360,7 @@ namespace safeusa.Persistence.Migrations
 
                     b.HasIndex("Status", "NotifiedAt");
 
-                    b.ToTable("recallMatches");
+                    b.ToTable("recallMatches", (string)null);
                 });
 
             modelBuilder.Entity("safeusa.domain.RecallProduct", b =>
@@ -427,7 +427,7 @@ namespace safeusa.Persistence.Migrations
 
                     b.HasIndex("BrandNormalized", "ModelNormalized");
 
-                    b.ToTable("RecallProduct");
+                    b.ToTable("RecallProduct", (string)null);
                 });
 
             modelBuilder.Entity("safeusa.domain.Role", b =>
@@ -624,7 +624,7 @@ namespace safeusa.Persistence.Migrations
                         .HasForeignKey("RecallProductId")
                         .OnDelete(DeleteBehavior.NoAction);
 
-                    b.OwnsOne("safeusa.domain.MatchResolution", "Resolution", b1 =>
+                    b.OwnsOne("safeusa.domain.RecallMatch.Resolution#safeusa.domain.MatchResolution", "Resolution", b1 =>
                         {
                             b1.Property<int>("RecallMatchId")
                                 .HasColumnType("int");
@@ -648,7 +648,7 @@ namespace safeusa.Persistence.Migrations
 
                             b1.HasKey("RecallMatchId");
 
-                            b1.ToTable("recallMatches");
+                            b1.ToTable("recallMatches", (string)null);
 
                             b1.WithOwner()
                                 .HasForeignKey("RecallMatchId");

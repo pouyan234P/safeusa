@@ -13,3 +13,4 @@ C:\Project\safeusa\core\Application\safeusa.application\obj\Debug\net8.0\safeusa
 C:\Project\safeusa\core\Application\safeusa.application\obj\Debug\net8.0\refint\safeusa.application.dll
 C:\Project\safeusa\core\Application\safeusa.application\obj\Debug\net8.0\safeusa.application.pdb
 C:\Project\safeusa\core\Application\safeusa.application\obj\Debug\net8.0\ref\safeusa.application.dll
+C:\Project\safeusa\core\Application\safeusa.application\obj\Debug\net8.0\safeusa.application.sourcelink.json

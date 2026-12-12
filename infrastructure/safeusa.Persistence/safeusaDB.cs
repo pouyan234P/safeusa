@@ -31,7 +31,6 @@ namespace safeusa.Persistence
         protected override void OnModelCreating(ModelBuilder builder)
         {
             base.OnModelCreating(builder);
-            builder.ApplyConfigurationsFromAssembly(typeof(persistenceServicesRegistration).Assembly);
             builder.Entity<UserRole>(userrole =>
             {
                 userrole.HasKey(ur => new { ur.UserId, ur.RoleId });

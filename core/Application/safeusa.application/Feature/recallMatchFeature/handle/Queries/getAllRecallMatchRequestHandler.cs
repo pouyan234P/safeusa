@@ -1,6 +1,6 @@
 ﻿using AutoMapper;
 using MediatR;
-using safeusa.application.DTO;
+using safeusa.application.DTO.RecallMatches;
 using safeusa.application.Feature.recallMatchFeature.request.Queries;
 using safeusa.application.IRepository;
 using System;

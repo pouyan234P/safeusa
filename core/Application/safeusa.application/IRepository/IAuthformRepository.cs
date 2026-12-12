@@ -1,4 +1,4 @@
-﻿using safeusa.application.DTO;
+﻿using safeusa.application.DTO.User;
 using safeusa.domain;
 using System;
 using System.Collections.Generic;

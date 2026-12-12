@@ -1,5 +1,9 @@
 using AutoMapper;
-using safeusa.application.DTO;
+using safeusa.application.DTO.Items;
+using safeusa.application.DTO.products;
+using safeusa.application.DTO.RecallMatches;
+using safeusa.application.DTO.Recalls;
+using safeusa.application.DTO.User;
 using safeusa.domain;
 
 namespace safeusa.application.helper

@@ -5,6 +5,7 @@ using Microsoft.Extensions.DependencyInjection;
 using safeusa.application.IRepository;
 using safeusa.domain;
 using safeusa.Persistence.Repository;
+using safeusa.presistence.Repository;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -22,6 +23,7 @@ namespace safeusa.Persistence
             services.AddScoped<IItemRepository,ItemRepository>();
             services.AddScoped<IRecallRepository,RecallRepository>();
             services.AddScoped<IRecallmatchRepository,RecallmatchRepository>();
+            services.AddScoped<IAuthformRepository, AuthformRepository>();
             IdentityBuilder builder = services.AddIdentityCore<User>();
 
             // Explicitly using the custom Role class

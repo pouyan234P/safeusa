@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("safeusa.domain")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1e803b104b6dfaea39457be2c2d9d37512e9e95f")]
 [assembly: System.Reflection.AssemblyProductAttribute("safeusa.domain")]
 [assembly: System.Reflection.AssemblyTitleAttribute("safeusa.domain")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -179,3 +179,4 @@ C:\Project\safeusa\presentation\api\safeusa.api\obj\Debug\net8.0\refint\safeusa.
 C:\Project\safeusa\presentation\api\safeusa.api\obj\Debug\net8.0\safeusa.api.pdb
 C:\Project\safeusa\presentation\api\safeusa.api\obj\Debug\net8.0\safeusa.api.genruntimeconfig.cache
 C:\Project\safeusa\presentation\api\safeusa.api\obj\Debug\net8.0\ref\safeusa.api.dll
+C:\Project\safeusa\presentation\api\safeusa.api\obj\Debug\net8.0\safeusa.api.sourcelink.json

@@ -7,9 +7,6 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <Folder Include="DTO\Items\" />
-    <Folder Include="DTO\RecallMatches\" />
-    <Folder Include="DTO\Recalls\" />
     <Folder Include="Feature\authFeature\handles\Commands\" />
     <Folder Include="Feature\authFeature\handles\Queries\" />
     <Folder Include="Feature\authFeature\request\Commands\" />

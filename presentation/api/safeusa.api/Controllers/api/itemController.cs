@@ -2,9 +2,9 @@
 using System.Security.Claims;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
-using safeusa.application.DTO;
 using safeusa.application.Feature.itemFeature.request.Commands;
 using safeusa.application.Feature.itemFeature.request.Queries;
+using safeusa.application.DTO.Items;
 
 namespace safeusa.api.Controllers.api
 {
