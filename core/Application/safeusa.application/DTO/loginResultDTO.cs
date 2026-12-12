@@ -1,18 +1,15 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-
 namespace safeusa.application.DTO
 {
     public class loginResultDTO
     {
         public bool Success { get; set; }
         public string? Token { get; set; }
-        public string? Error { get; set; }
+        public DateTime? ExpiresAt { get; set; }          // UTC; log in again after this
+        public getUserDTO? User { get; set; }
+        public List<string> Errors { get; set; } = new();
 
-        public static loginResultDTO Ok(string token) => new() { Success = true, Token = token };
-        public static loginResultDTO Fail(string error) => new() { Success = false, Error = error };
+        public static loginResultDTO Ok(string token, DateTime expiresAt, getUserDTO user) =>
+            new() { Success = true, Token = token, ExpiresAt = expiresAt, User = user };
+        public static loginResultDTO Fail(params string[] errors) => new() { Success = false, Errors = errors.ToList() };
     }
 }

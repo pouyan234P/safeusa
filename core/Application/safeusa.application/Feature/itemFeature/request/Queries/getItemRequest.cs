@@ -1,15 +1,11 @@
-﻿using MediatR;
+using MediatR;
 using safeusa.application.DTO;
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 
 namespace safeusa.application.Feature.itemFeature.request.Queries
 {
-    public class getItemRequest: IRequest<getItemDTO>
+    public class getItemRequest : IRequest<getItemDTO>
     {
-        public required int id { get; set; }
+        public Guid PublicId { get; set; }
+        public int UserId { get; set; }        // from the token
     }
 }
