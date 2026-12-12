@@ -3,28 +3,24 @@
   "WorkspaceRootPath": "C:\\Project\\safeusa\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{FA3C3664-40D2-4A61-BC21-0899F73BC6C4}|infrastructure\\safeusa.Persistence\\safeusa.Persistence.csproj|c:\\project\\safeusa\\infrastructure\\safeusa.persistence\\safeusadb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{FA3C3664-40D2-4A61-BC21-0899F73BC6C4}|infrastructure\\safeusa.Persistence\\safeusa.Persistence.csproj|solutionrelative:infrastructure\\safeusa.persistence\\safeusadb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{08F4C795-CA2F-420C-9C74-5143E79C30F8}|core\\Domain\\safeusa.domain\\safeusa.domain.csproj|c:\\project\\safeusa\\core\\domain\\safeusa.domain\\recall.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08F4C795-CA2F-420C-9C74-5143E79C30F8}|core\\Domain\\safeusa.domain\\safeusa.domain.csproj|solutionrelative:core\\domain\\safeusa.domain\\recall.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16A77A30-08AB-4ECD-BC35-9B0CCE37B2AB}|core\\Application\\safeusa.application\\safeusa.application.csproj|c:\\project\\safeusa\\core\\application\\safeusa.application\\irepository\\irecallmatchrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16A77A30-08AB-4ECD-BC35-9B0CCE37B2AB}|core\\Application\\safeusa.application\\safeusa.application.csproj|solutionrelative:core\\application\\safeusa.application\\irepository\\irecallmatchrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08F4C795-CA2F-420C-9C74-5143E79C30F8}|core\\Domain\\safeusa.domain\\safeusa.domain.csproj|c:\\project\\safeusa\\core\\domain\\safeusa.domain\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08F4C795-CA2F-420C-9C74-5143E79C30F8}|core\\Domain\\safeusa.domain\\safeusa.domain.csproj|solutionrelative:core\\domain\\safeusa.domain\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08F4C795-CA2F-420C-9C74-5143E79C30F8}|core\\Domain\\safeusa.domain\\safeusa.domain.csproj|c:\\project\\safeusa\\core\\domain\\safeusa.domain\\vin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08F4C795-CA2F-420C-9C74-5143E79C30F8}|core\\Domain\\safeusa.domain\\safeusa.domain.csproj|solutionrelative:core\\domain\\safeusa.domain\\vin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{08F4C795-CA2F-420C-9C74-5143E79C30F8}|core\\Domain\\safeusa.domain\\safeusa.domain.csproj|c:\\project\\safeusa\\core\\domain\\safeusa.domain\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{08F4C795-CA2F-420C-9C74-5143E79C30F8}|core\\Domain\\safeusa.domain\\safeusa.domain.csproj|solutionrelative:core\\domain\\safeusa.domain\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Project\\safeusa\\infrastructure\\safeusa.Persistence\\Migrations\\20261209221729_ts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:infrastructure\\safeusa.Persistence\\Migrations\\20261209221729_ts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{08F4C795-CA2F-420C-9C74-5143E79C30F8}|core\\Domain\\safeusa.domain\\safeusa.domain.csproj|c:\\project\\safeusa\\core\\domain\\safeusa.domain\\recallmatch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{08F4C795-CA2F-420C-9C74-5143E79C30F8}|core\\Domain\\safeusa.domain\\safeusa.domain.csproj|solutionrelative:core\\domain\\safeusa.domain\\recallmatch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{08F4C795-CA2F-420C-9C74-5143E79C30F8}|core\\Domain\\safeusa.domain\\safeusa.domain.csproj|c:\\project\\safeusa\\core\\domain\\safeusa.domain\\matchresolution.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{08F4C795-CA2F-420C-9C74-5143E79C30F8}|core\\Domain\\safeusa.domain\\safeusa.domain.csproj|solutionrelative:core\\domain\\safeusa.domain\\matchresolution.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{16A77A30-08AB-4ECD-BC35-9B0CCE37B2AB}|core\\Application\\safeusa.application\\safeusa.application.csproj|c:\\project\\safeusa\\core\\application\\safeusa.application\\irepository\\iauthformrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{16A77A30-08AB-4ECD-BC35-9B0CCE37B2AB}|core\\Application\\safeusa.application\\safeusa.application.csproj|solutionrelative:core\\application\\safeusa.application\\irepository\\iauthformrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{08F4C795-CA2F-420C-9C74-5143E79C30F8}|core\\Domain\\safeusa.domain\\safeusa.domain.csproj|c:\\project\\safeusa\\core\\domain\\safeusa.domain\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -38,76 +34,76 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "20261209221729_ts.cs",
-              "DocumentMoniker": "C:\\Project\\safeusa\\infrastructure\\safeusa.Persistence\\Migrations\\20261209221729_ts.cs",
-              "RelativeDocumentMoniker": "infrastructure\\safeusa.Persistence\\Migrations\\20261209221729_ts.cs",
-              "ToolTip": "C:\\Project\\safeusa\\infrastructure\\safeusa.Persistence\\Migrations\\20261209221729_ts.cs",
-              "RelativeToolTip": "infrastructure\\safeusa.Persistence\\Migrations\\20261209221729_ts.cs",
+              "DocumentIndex": 0,
+              "Title": "Recall.cs",
+              "DocumentMoniker": "C:\\Project\\safeusa\\core\\Domain\\safeusa.domain\\Recall.cs",
+              "RelativeDocumentMoniker": "core\\Domain\\safeusa.domain\\Recall.cs",
+              "ToolTip": "C:\\Project\\safeusa\\core\\Domain\\safeusa.domain\\Recall.cs",
+              "RelativeToolTip": "core\\Domain\\safeusa.domain\\Recall.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-09T22:17:29.906Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "RecallMatch.cs",
-              "DocumentMoniker": "C:\\Project\\safeusa\\core\\Domain\\safeusa.domain\\RecallMatch.cs",
-              "RelativeDocumentMoniker": "core\\Domain\\safeusa.domain\\RecallMatch.cs",
-              "ToolTip": "C:\\Project\\safeusa\\core\\Domain\\safeusa.domain\\RecallMatch.cs",
-              "RelativeToolTip": "core\\Domain\\safeusa.domain\\RecallMatch.cs",
-              "ViewState": "AgIAABsAAAAAAAAAAAAywC8AAAAgAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-09T22:11:00.23Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "MatchResolution.cs",
-              "DocumentMoniker": "C:\\Project\\safeusa\\core\\Domain\\safeusa.domain\\MatchResolution.cs",
-              "RelativeDocumentMoniker": "core\\Domain\\safeusa.domain\\MatchResolution.cs",
-              "ToolTip": "C:\\Project\\safeusa\\core\\Domain\\safeusa.domain\\MatchResolution.cs",
-              "RelativeToolTip": "core\\Domain\\safeusa.domain\\MatchResolution.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-09T22:10:25.456Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "IAuthformRepository.cs",
-              "DocumentMoniker": "C:\\Project\\safeusa\\core\\Application\\safeusa.application\\IRepository\\IAuthformRepository.cs",
-              "RelativeDocumentMoniker": "core\\Application\\safeusa.application\\IRepository\\IAuthformRepository.cs",
-              "ToolTip": "C:\\Project\\safeusa\\core\\Application\\safeusa.application\\IRepository\\IAuthformRepository.cs",
-              "RelativeToolTip": "core\\Application\\safeusa.application\\IRepository\\IAuthformRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-09T22:03:06.743Z",
+              "WhenOpened": "2026-12-10T02:50:24.719Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "IRecallmatchRepository.cs",
+              "DocumentMoniker": "C:\\Project\\safeusa\\core\\Application\\safeusa.application\\IRepository\\IRecallmatchRepository.cs",
+              "RelativeDocumentMoniker": "core\\Application\\safeusa.application\\IRepository\\IRecallmatchRepository.cs",
+              "ToolTip": "C:\\Project\\safeusa\\core\\Application\\safeusa.application\\IRepository\\IRecallmatchRepository.cs",
+              "RelativeToolTip": "core\\Application\\safeusa.application\\IRepository\\IRecallmatchRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T22:38:35.021Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Item.cs",
+              "DocumentMoniker": "C:\\Project\\safeusa\\core\\Domain\\safeusa.domain\\Item.cs",
+              "RelativeDocumentMoniker": "core\\Domain\\safeusa.domain\\Item.cs",
+              "ToolTip": "C:\\Project\\safeusa\\core\\Domain\\safeusa.domain\\Item.cs",
+              "RelativeToolTip": "core\\Domain\\safeusa.domain\\Item.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAA5wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T22:33:59.719Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Vin.cs",
+              "DocumentMoniker": "C:\\Project\\safeusa\\core\\Domain\\safeusa.domain\\Vin.cs",
+              "RelativeDocumentMoniker": "core\\Domain\\safeusa.domain\\Vin.cs",
+              "ToolTip": "C:\\Project\\safeusa\\core\\Domain\\safeusa.domain\\Vin.cs",
+              "RelativeToolTip": "core\\Domain\\safeusa.domain\\Vin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T22:33:58.481Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "UserRole.cs",
               "DocumentMoniker": "C:\\Project\\safeusa\\core\\Domain\\safeusa.domain\\UserRole.cs",
               "RelativeDocumentMoniker": "core\\Domain\\safeusa.domain\\UserRole.cs",
               "ToolTip": "C:\\Project\\safeusa\\core\\Domain\\safeusa.domain\\UserRole.cs",
               "RelativeToolTip": "core\\Domain\\safeusa.domain\\UserRole.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-09T22:01:55.466Z",
+              "WhenOpened": "2026-12-09T22:33:57.237Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 5,
               "Title": "User.cs",
               "DocumentMoniker": "C:\\Project\\safeusa\\core\\Domain\\safeusa.domain\\User.cs",
               "RelativeDocumentMoniker": "core\\Domain\\safeusa.domain\\User.cs",
@@ -115,20 +111,7 @@
               "RelativeToolTip": "core\\Domain\\safeusa.domain\\User.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-09T21:58:59.898Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "safeusaDB.cs",
-              "DocumentMoniker": "C:\\Project\\safeusa\\infrastructure\\safeusa.Persistence\\safeusaDB.cs",
-              "RelativeDocumentMoniker": "infrastructure\\safeusa.Persistence\\safeusaDB.cs",
-              "ToolTip": "C:\\Project\\safeusa\\infrastructure\\safeusa.Persistence\\safeusaDB.cs",
-              "RelativeToolTip": "infrastructure\\safeusa.Persistence\\safeusaDB.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAACAAAAAqAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-09T21:56:51.933Z",
+              "WhenOpened": "2026-12-09T22:33:53.066Z",
               "EditorCaption": ""
             }
           ]

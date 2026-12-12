@@ -1,7 +1,10 @@
-﻿using MediatR;
-using System.Security.Claims;
-using Microsoft.AspNetCore.Http;
+using MediatR;
 using Microsoft.AspNetCore.Mvc;
+<<<<<<< HEAD
+=======
+using safeusa.api.Extensions;
+using safeusa.application.DTO;
+>>>>>>> fb66dee1e818c1a8315d156a445b8670641d0779
 using safeusa.application.Feature.itemFeature.request.Commands;
 using safeusa.application.Feature.itemFeature.request.Queries;
 using safeusa.application.DTO.Items;
@@ -19,61 +22,49 @@ namespace safeusa.api.Controllers.api
             _mediator = mediator;
         }
 
-        [HttpPost("addItem")]
-        public async Task<IActionResult> addItem([FromBody]setItemDTO myitemDTO)
+        // GET api/item → my items
+        [HttpGet]
+        public async Task<IActionResult> getMyItems()
         {
-            if (!int.TryParse(User.FindFirstValue(ClaimTypes.NameIdentifier), out var userId))
-                return Unauthorized();
-
-            try
-            {
-                var command = new createItemCommand
-                {
-                    itemDTO = myitemDTO,
-                    UserId = userId
-                };
-                var result=await _mediator.Send(command);
-                return Ok(result);
-            }
-            catch (Exception e)
-            {
-                return BadRequest();
-            }
+            var result = await _mediator.Send(new getAllItemRequest { UserId = User.GetUserId() });
+            return Ok(result);
         }
 
-        [HttpGet("getitem/{id}")]
-        public async Task<IActionResult> getitem(int id)
+        // GET api/item/{publicId}
+        [HttpGet("{publicId:guid}")]
+        public async Task<IActionResult> getItem(Guid publicId)
         {
-            try
-            {
-                var result = await _mediator.Send(new getItemRequest
-                {
-                    id = id
-                });
-                return Ok(result);
-            }
-            catch (Exception e)
-            {
-                return BadRequest();
-            }
+            var result = await _mediator.Send(new getItemRequest { PublicId = publicId, UserId = User.GetUserId() });
+            return Ok(result);
         }
 
-        [HttpGet("getAllItem/{userid}")]
-        public async Task<IActionResult> getAllItem(int userid)
+        // POST api/item
+        [HttpPost]
+        public async Task<IActionResult> addItem([FromBody] setItemDTO itemDTO)
         {
-            try
-            {
-                var result = await _mediator.Send(new getAllItemRequest
-                {
-                    id = userid
-                });
-                return Ok(result);
+            var result = await _mediator.Send(new createItemCommand { itemDTO = itemDTO, UserId = User.GetUserId() });
+            return CreatedAtAction(nameof(getItem), new { publicId = result.publicId }, result);
+        }
 
-            }
-            catch(Exception e)
+        // PUT api/item/{publicId}
+        [HttpPut("{publicId:guid}")]
+        public async Task<IActionResult> updateItem(Guid publicId, [FromBody] setItemDTO itemDTO)
+        {
+            var result = await _mediator.Send(new updateItemCommand
             {
-                return NotFound();
-            }
+                PublicId = publicId,
+                itemDTO = itemDTO,
+                UserId = User.GetUserId()
+            });
+            return Ok(result);
+        }
+
+        // DELETE api/item/{publicId} → soft delete
+        [HttpDelete("{publicId:guid}")]
+        public async Task<IActionResult> removeItem(Guid publicId)
+        {
+            var result = await _mediator.Send(new removeItemCommand { PublicId = publicId, UserId = User.GetUserId() });
+            return Ok(result);
         }
     }
 }

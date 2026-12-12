@@ -1,15 +1,8 @@
-﻿using Microsoft.AspNetCore.Components;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Metadata.Builders;
 using safeusa.domain;
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Reflection.Emit;
-using System.Text;
-using System.Threading.Tasks;
 
 namespace safeusa.Persistence
 {
@@ -22,21 +15,45 @@ namespace safeusa.Persistence
         public DbSet<Item> items { get; set; }
         public DbSet<Recall> recalls { get; set; }
         public DbSet<RecallMatch> recallMatches { get; set; }
+
         protected override void ConfigureConventions(ModelConfigurationBuilder configurationBuilder)
         {
             configurationBuilder.Properties<Vin>()
                 .HaveConversion<VinConverter>()
                 .HaveMaxLength(Vin.Length);
         }
+
         protected override void OnModelCreating(ModelBuilder builder)
         {
             base.OnModelCreating(builder);
+<<<<<<< HEAD
+=======
+
+            // Runs ItemConfiguration, RecallConfiguration, RecallProductConfiguration and
+            // RecallMatchConfiguration below. Without this line none of them are used.
+            builder.ApplyConfigurationsFromAssembly(typeof(safeusaDB).Assembly);
+
+            // MatchResolution is a value object stored as columns on RecallMatches, never its own table.
+            builder.Owned<MatchResolution>();
+
+>>>>>>> fb66dee1e818c1a8315d156a445b8670641d0779
             builder.Entity<UserRole>(userrole =>
             {
                 userrole.HasKey(ur => new { ur.UserId, ur.RoleId });
-                userrole.HasOne(ur => ur.Role).WithMany(ur => ur.UserRoles).HasForeignKey(ur => ur.RoleId).IsRequired();
+
+                userrole.HasOne(ur => ur.Role)
+                    .WithMany(r => r.UserRoles)
+                    .HasForeignKey(ur => ur.RoleId)
+                    .IsRequired();
+
+                // Uses the existing UserId column (fixes the "UserId1 created in shadow state" warning).
+                userrole.HasOne(ur => ur.User)
+                    .WithMany(u => u.userRoles)
+                    .HasForeignKey(ur => ur.UserId)
+                    .IsRequired();
             });
         }
+
         public class ItemConfiguration : IEntityTypeConfiguration<Item>
         {
             public void Configure(EntityTypeBuilder<Item> b)
@@ -44,13 +61,19 @@ namespace safeusa.Persistence
                 b.HasKey(x => x.Id);
                 b.HasIndex(x => x.PublicId).IsUnique();
 
-                b.Property(x => x.UserId).HasMaxLength(450).IsRequired();
+                b.Property(x => x.UserId).IsRequired();
+
+                // Every item belongs to one user; a user has many items.
+                b.HasOne(x => x.User)
+                    .WithMany(u => u.Items)
+                    .HasForeignKey(x => x.UserId)
+                    .OnDelete(DeleteBehavior.Restrict);   // deactivate users (CurrentStatus) instead of deleting them
                 b.Property(x => x.Name).HasMaxLength(120).IsRequired();
                 b.Property(x => x.Brand).HasMaxLength(100);
                 b.Property(x => x.Model).HasMaxLength(100);
                 b.Property(x => x.BrandNormalized).HasMaxLength(100);
                 b.Property(x => x.ModelNormalized).HasMaxLength(100);
-                // Vin value object <-> varchar(17). EF skips the converter for nulls.
+                // Vin value object <-> char(17). EF skips the converter for nulls.
                 b.Property(x => x.Vin)
                     .HasConversion(v => v.Value, s => new Vin(s))
                     .HasMaxLength(Vin.Length)

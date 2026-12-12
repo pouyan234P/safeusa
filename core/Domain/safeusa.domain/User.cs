@@ -1,4 +1,4 @@
-﻿
+
 using Microsoft.AspNetCore.Identity;
 using System;
 using System.Collections.Generic;
@@ -11,6 +11,7 @@ namespace safeusa.domain
     public class User: IdentityUser<int>
     {
         public virtual ICollection<UserRole> userRoles { get; set; }
+        public virtual ICollection<Item> Items { get; set; } = new List<Item>();
         public int personID { get; set; }
         public bool CurrentStatus { get; set; }
         public string Name { get; set; }

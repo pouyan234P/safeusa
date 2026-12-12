@@ -24,7 +24,8 @@ namespace safeusa.application.helper
                 .ForMember(d => d.AddedAt, o => o.MapFrom(_ => DateTime.UtcNow))
                 .ForMember(d => d.LastCheckedAt, o => o.Ignore())
                 .ForMember(d => d.RemovedAt, o => o.Ignore())
-                .ForMember(d => d.Matches, o => o.Ignore());
+                .ForMember(d => d.Matches, o => o.Ignore())
+                .ForMember(d => d.User, o => o.Ignore());
 
             CreateMap<Item, getItemDTO>()
                 .ForMember(d => d.OpenRecallCount, o => o.MapFrom(s => s.Matches.Count(m => m.IsOpen)));
@@ -39,13 +40,12 @@ namespace safeusa.application.helper
             CreateMap<setRecallDTO, Recall>()
                 .ForMember(d => d.Id, o => o.Ignore())
                 .ForMember(d => d.PublicId, o => o.Ignore())
-                .ForMember(d => d.Matches, o => o.Ignore());
+                .ForMember(d => d.Matches, o => o.Ignore())
+                .ForMember(d => d.FirstSeenAt, o => o.Ignore())
+                .ForMember(d => d.LastSyncedAt, o => o.Ignore());
             CreateMap<Recall, getRecall>();
 
-            // RecallMatch
-            CreateMap<setRecallmatchDTO, RecallMatch>()
-                .ForMember(d => d.MatchedAt, o => o.MapFrom(_ => DateTime.UtcNow));
-
+            // RecallMatch (created by recallMatchingService, never mapped from client input)
             CreateMap<RecallMatch, getRecallMatch>()
                 .ForMember(d => d.ItemName, o => o.MapFrom(s => s.Item.Name))
                 .ForMember(d => d.ResolvedAt, o => o.MapFrom(s => s.Resolution == null ? (DateTime?)null : s.Resolution.ResolvedAt))
@@ -66,7 +66,7 @@ namespace safeusa.application.helper
                 .ForAllMembers(o => o.Condition((src, dest, value) => value != null));
 
             CreateMap<User, getUserDTO>()
-                .ForMember(d => d.Roles, o => o.MapFrom(s => s.userRoles.Select(r => r.Role.Name)));
+                .ForMember(d => d.Roles, o => o.Ignore());        // handlers fill this from UserManager.GetRolesAsync
 
             // Role
             CreateMap<setRoleDTO, Role>();

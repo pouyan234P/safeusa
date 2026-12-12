@@ -1,4 +1,4 @@
-﻿using safeusa.domain.enums;
+using safeusa.domain.enums;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -13,10 +13,13 @@ namespace safeusa.domain
         private string _name = "";
         private string? _brand;
         private string? _model;
+        private string? _upc;
+        private string? _modelNumber;
 
         public Guid PublicId { get; init; } = Guid.NewGuid();  // expose this in the API, not Id
 
-        public int UserId { get; init; } 
+        public int UserId { get; init; }                       // owner
+        public User User { get; init; } = null!;
         public ItemCategory Category { get; set; }
 
         public string Name                                     // "My Camry"
@@ -52,8 +55,17 @@ namespace safeusa.domain
         public string? ModelNormalized { get; private set; }
 
         public Vin? Vin { get; set; }                          // value object: always valid or null
-        public string? Upc { get; set; }                       // barcode
-        public string? ModelNumber { get; set; }               // car seats, appliances: "NP-200"
+        public string? Upc                                     // barcode, digits only
+        {
+            get => _upc;
+            set => _upc = Clean(value);
+        }
+
+        public string? ModelNumber                             // car seats, appliances: "NP-200"
+        {
+            get => _modelNumber;
+            set => _modelNumber = TextNormalizer.Normalize(value);   // "np-200 " -> "NP-200", so matching never depends on case
+        }
         public string? SerialNumber { get; set; }
         public DateOnly? ManufactureDate { get; set; }         // from the product label
 

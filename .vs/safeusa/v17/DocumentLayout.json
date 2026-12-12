@@ -59,8 +59,7 @@
               "RelativeToolTip": "core\\Application\\safeusa.application\\IRepository\\IRecallmatchRepository.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-09T22:38:35.021Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-09T22:38:35.021Z"
             },
             {
               "$type": "Document",
@@ -72,8 +71,7 @@
               "RelativeToolTip": "core\\Domain\\safeusa.domain\\Item.cs",
               "ViewState": "AgIAABMAAAAAAAAAAAA5wAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-09T22:33:59.719Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-09T22:33:59.719Z"
             },
             {
               "$type": "Document",
@@ -85,8 +83,7 @@
               "RelativeToolTip": "core\\Domain\\safeusa.domain\\Vin.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-09T22:33:58.481Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-09T22:33:58.481Z"
             },
             {
               "$type": "Document",
@@ -98,8 +95,7 @@
               "RelativeToolTip": "core\\Domain\\safeusa.domain\\UserRole.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-09T22:33:57.237Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-09T22:33:57.237Z"
             },
             {
               "$type": "Document",
@@ -111,8 +107,7 @@
               "RelativeToolTip": "core\\Domain\\safeusa.domain\\User.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-09T22:33:53.066Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-09T22:33:53.066Z"
             }
           ]
         }

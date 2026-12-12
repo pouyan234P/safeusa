@@ -1,4 +1,5 @@
-﻿using FluentValidation;
+using safeusa.application.Services;
+using FluentValidation;
 using MediatR;
 using Microsoft.Extensions.DependencyInjection;
 using safeusa.application.Behaviours;
@@ -20,6 +21,11 @@ namespace safeusa.application
             services.AddValidatorsFromAssembly(Assembly.GetExecutingAssembly());
             // Register the validation pipeline behavior
             services.AddTransient(typeof(IPipelineBehavior<,>),typeof(ValidationBehaviour<,>));
+
+            // Recall matching
+            services.AddSingleton<recallMatcher>();             // pure rules, no state
+            services.AddScoped<recallMatchingService>();        // uses the repositories (scoped DbContext)
+            services.AddSingleton<recallEmailBuilder>();        // writes the recall emails
             return services;
         }
 

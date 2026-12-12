@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("safeusa.application")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1e803b104b6dfaea39457be2c2d9d37512e9e95f")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+02a2c9838790bd55901e3d494733e2b269f51748")]
 [assembly: System.Reflection.AssemblyProductAttribute("safeusa.application")]
 [assembly: System.Reflection.AssemblyTitleAttribute("safeusa.application")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
